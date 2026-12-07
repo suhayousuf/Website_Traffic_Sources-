@@ -1,0 +1,93 @@
+Date,Source,Medium,Campaign,Device,Landing Page,Visits,Conversions,Bounce Rate
+2025-01-01,Search Engine,Organic,seo_content,Mobile,/home,260,11,49
+2025-01-05,Referral,Referral,partner_links,Tablet,/blog,102,3,45
+2025-01-09,Social Media,Organic Social,social_posts,Desktop,/products,214,6,45
+2025-01-13,Email,Email,monthly_newsletter,Mobile,/contact,156,11,52
+2025-01-17,Direct,Direct,brand_returning,Tablet,/blog,198,10,48
+2025-01-21,Search Engine,Paid Search,brand_search,Tablet,/products,345,16,44
+2025-01-25,Referral,Referral,partner_links,Desktop,/contact,92,4,39
+2025-01-29,Direct,Direct,brand_returning,Mobile,/pricing,154,10,51
+2025-02-02,Search Engine,Organic,seo_content,Tablet,/products,301,13,47
+2025-02-06,Referral,Referral,partner_links,Desktop,/contact,143,5,42
+2025-02-10,Social Media,Organic Social,social_posts,Desktop,/pricing,255,7,43
+2025-02-14,Email,Email,monthly_newsletter,Mobile,/home,197,14,50
+2025-02-18,Direct,Direct,brand_returning,Tablet,/contact,144,7,46
+2025-02-22,Search Engine,Paid Search,brand_search,Desktop,/pricing,291,13,41
+2025-02-26,Email,Email,monthly_newsletter,Mobile,/home,153,11,53
+2025-03-02,Direct,Direct,brand_returning,Mobile,/blog,234,14,49
+2025-03-06,Search Engine,Organic,seo_content,Tablet,/pricing,410,18,45
+2025-03-10,Referral,Referral,partner_links,Desktop,/home,106,3,40
+2025-03-14,Social Media,Organic Social,social_posts,Mobile,/blog,241,7,57
+2025-03-18,Email,Email,monthly_newsletter,Tablet,/products,171,12,48
+2025-03-22,Direct,Direct,brand_returning,Tablet,/home,222,12,44
+2025-03-26,Social Media,Paid Social,spring_campaign,Desktop,/blog,302,8,44
+2025-03-30,Email,Email,monthly_newsletter,Mobile,/products,232,16,51
+2025-04-03,Direct,Direct,brand_returning,Tablet,/contact,169,10,47
+2025-04-07,Search Engine,Organic,seo_content,Desktop,/blog,345,15,42
+2025-04-11,Referral,Referral,partner_links,Desktop,/products,156,5,38
+2025-04-15,Social Media,Organic Social,social_posts,Mobile,/contact,290,8,55
+2025-04-19,Email,Email,monthly_newsletter,Tablet,/pricing,220,16,46
+2025-04-23,Referral,Referral,partner_links,Desktop,/products,103,3,41
+2025-04-27,Social Media,Paid Social,spring_campaign,Mobile,/contact,237,6,58
+2025-05-01,Email,Email,monthly_newsletter,Mobile,/pricing,140,10,49
+2025-05-05,Direct,Direct,brand_returning,Tablet,/home,182,11,45
+2025-05-09,Search Engine,Organic,seo_content,Desktop,/contact,329,14,40
+2025-05-13,Referral,Referral,partner_links,Mobile,/pricing,171,5,52
+2025-05-17,Social Media,Organic Social,social_posts,Tablet,/home,188,5,53
+2025-05-21,Search Engine,Paid Search,brand_search,Tablet,/blog,285,14,44
+2025-05-25,Referral,Referral,partner_links,Desktop,/pricing,127,3,39
+2025-05-29,Social Media,Paid Social,spring_campaign,Mobile,/home,239,6,56
+2025-06-02,Email,Email,monthly_newsletter,Tablet,/blog,181,12,47
+2025-06-06,Direct,Direct,brand_returning,Desktop,/products,223,13,42
+2025-06-10,Search Engine,Organic,seo_content,Desktop,/home,275,12,38
+2025-06-14,Referral,Referral,partner_links,Mobile,/blog,117,4,50
+2025-06-18,Direct,Direct,brand_returning,Tablet,/products,179,10,46
+2025-06-22,Search Engine,Paid Search,brand_search,Desktop,/contact,326,16,41
+2025-06-26,Referral,Referral,partner_links,Mobile,/blog,168,5,53
+2025-06-30,Social Media,Paid Social,spring_campaign,Mobile,/products,185,5,54
+2025-07-04,Email,Email,monthly_newsletter,Tablet,/contact,127,9,45
+2025-07-08,Direct,Direct,brand_returning,Desktop,/pricing,169,10,40
+2025-07-12,Search Engine,Organic,seo_content,Mobile,/products,316,14,52
+2025-07-16,Email,Email,monthly_newsletter,Tablet,/contact,178,12,48
+2025-07-20,Direct,Direct,brand_returning,Tablet,/pricing,220,13,44
+2025-07-24,Search Engine,Paid Search,brand_search,Desktop,/home,272,13,39
+2025-07-28,Referral,Referral,partner_links,Mobile,/contact,114,3,51
+2025-08-01,Social Media,Paid Social,spring_campaign,Tablet,/pricing,226,6,52
+2025-08-05,Email,Email,monthly_newsletter,Desktop,/home,168,12,42
+2025-08-09,Direct,Direct,brand_returning,Desktop,/blog,210,13,38
+2025-08-13,Social Media,Organic Social,social_posts,Mobile,/pricing,182,4,55
+2025-08-17,Email,Email,monthly_newsletter,Tablet,/home,124,8,46
+2025-08-21,Direct,Direct,brand_returning,Desktop,/blog,166,10,41
+2025-08-25,Search Engine,Paid Search,brand_search,Mobile,/products,313,15,53
+2025-08-29,Referral,Referral,partner_links,Mobile,/home,155,4,49
+2025-09-02,Social Media,Paid Social,spring_campaign,Tablet,/blog,267,7,50
+2025-09-06,Email,Email,monthly_newsletter,Desktop,/products,114,8,40
+2025-09-10,Referral,Referral,partner_links,Mobile,/contact,111,5,52
+2025-09-14,Social Media,Organic Social,social_posts,Tablet,/blog,223,5,53
+2025-09-18,Email,Email,monthly_newsletter,Tablet,/products,165,11,44
+2025-09-22,Direct,Direct,brand_returning,Desktop,/contact,207,12,39
+2025-09-26,Search Engine,Paid Search,brand_search,Mobile,/pricing,354,17,51
+2025-09-30,Referral,Referral,partner_links,Tablet,/products,101,3,47
+2025-10-04,Social Media,Paid Social,spring_campaign,Desktop,/contact,255,6,47
+2025-10-08,Search Engine,Organic,seo_content,Desktop,/pricing,372,17,38
+2025-10-12,Referral,Referral,partner_links,Mobile,/home,182,7,50
+2025-10-16,Social Media,Organic Social,social_posts,Tablet,/contact,316,7,51
+2025-10-20,Email,Email,monthly_newsletter,Desktop,/pricing,133,9,41
+2025-10-24,Direct,Direct,brand_returning,Mobile,/home,183,11,53
+2025-10-28,Search Engine,Paid Search,brand_search,Mobile,/blog,360,17,49
+2025-11-01,Referral,Referral,partner_links,Tablet,/pricing,170,5,45
+2025-11-05,Direct,Direct,brand_returning,Desktop,/home,244,13,40
+2025-11-09,Search Engine,Organic,seo_content,Mobile,/blog,421,20,52
+2025-11-13,Referral,Referral,partner_links,Tablet,/products,117,5,48
+2025-11-17,Social Media,Organic Social,social_posts,Tablet,/home,252,6,49
+2025-11-21,Email,Email,monthly_newsletter,Desktop,/blog,182,12,39
+2025-11-25,Direct,Direct,brand_returning,Mobile,/products,232,13,51
+2025-11-29,Search Engine,Paid Search,brand_search,Tablet,/contact,409,20,47
+2025-12-03,Email,Email,monthly_newsletter,Desktop,/blog,108,6,42
+2025-12-07,Direct,Direct,brand_returning,Desktop,/products,150,8,38
+2025-12-11,Search Engine,Organic,seo_content,Mobile,/contact,297,14,50
+2025-12-15,Referral,Referral,partner_links,Tablet,/pricing,139,6,46
+2025-12-19,Social Media,Organic Social,social_posts,Desktop,/products,251,6,46
+2025-12-23,Email,Email,monthly_newsletter,Mobile,/contact,193,13,53
+2025-12-27,Direct,Direct,brand_returning,Mobile,/pricing,140,8,49
+2025-12-31,Social Media,Paid Social,spring_campaign,Tablet,/home,207,6,50
